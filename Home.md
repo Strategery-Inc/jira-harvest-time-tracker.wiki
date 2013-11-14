@@ -1,6 +1,8 @@
 Harvest Real-Time Tracking - by Strategery
 =========================
 
+**NEW!** We're raising funds to integrate with JIRA Worklogs, and we'd appreciate your help! You can contribute here: http://igg.me/at/jira-harvest/x/5397316
+
 Track time in Harvest directly from your JIRA issues!
 
 Download this **free** JIRA Plugin at: https://marketplace.atlassian.com/1211356
