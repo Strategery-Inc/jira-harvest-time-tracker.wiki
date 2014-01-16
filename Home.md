@@ -21,10 +21,10 @@ We don't offer direct support for this add-on. But you'll find anything you need
 # Screenshots
 
 ##### Widget Location
-![images/Marketplace/20130110/920x450/screen-1-b.png](images/Marketplace/20130110/920x450/screen-1-b.png)
+![https://raw2.github.com/Strategery-Inc/jira-harvest-time-tracker/master/images/Marketplace/20130110/920x450/screen-1-b.png](https://raw2.github.com/Strategery-Inc/jira-harvest-time-tracker/master/images/Marketplace/20130110/920x450/screen-1-b.png)
 
 ##### Harvest Popup
-![images/Marketplace/20130110/920x450/screen-4-b.png](images/Marketplace/20130110/920x450/screen-4-b.png)
+![https://raw2.github.com/Strategery-Inc/jira-harvest-time-tracker/master/images/Marketplace/20130110/920x450/screen-4-b.png](https://raw2.github.com/Strategery-Inc/jira-harvest-time-tracker/master/images/Marketplace/20130110/920x450/screen-4-b.png)
 
 ##### Worklog Integration
-![images/Marketplace/20130110/920x450/screen-3.png](images/Marketplace/20130110/920x450/screen-3.png)
+![https://raw2.github.com/Strategery-Inc/jira-harvest-time-tracker/master/images/Marketplace/20130110/920x450/screen-3.png](https://raw2.github.com/Strategery-Inc/jira-harvest-time-tracker/master/images/Marketplace/20130110/920x450/screen-3.png)
