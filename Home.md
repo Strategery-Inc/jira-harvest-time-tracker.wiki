@@ -1,11 +1,9 @@
 Harvest Real-Time Tracking - by Strategery
 =========================
 
-**NEW!** We're raising funds to integrate with JIRA Worklogs, and we'd appreciate your help! You can contribute here: http://igg.me/at/jira-harvest/x/5397316
-
 Track time in Harvest directly from your JIRA issues!
 
-Download this **free** JIRA Plugin at: https://marketplace.atlassian.com/1211356
+Download this JIRA Plugin at: https://marketplace.atlassian.com/1211356
 
 ### OnDemand Support
 This plugin is not yet available for OnDemand. As shown in the roadmap below we're planning on adding it there right after we integrate it with JIRA Worklogs. We appreciate your reviews asking for OnDemand availability and we'll do our best to have that ready as soon as possible.
@@ -23,7 +21,10 @@ We don't offer direct support for this add-on. But you'll find anything you need
 # Screenshots
 
 ##### Widget Location
-![Widget Location](https://raw.github.com/Strategery-Inc/jira-harvest-time-tracker/master/images/widget-location.png)
+![images/Marketplace/20130110/920x450/screen-1-b.png](images/Marketplace/20130110/920x450/screen-1-b.png)
 
 ##### Harvest Popup
-![Harvest Popup](https://raw.github.com/Strategery-Inc/jira-harvest-time-tracker/master/images/track-time-popup.png)
+![images/Marketplace/20130110/920x450/screen-4-b.png](images/Marketplace/20130110/920x450/screen-4-b.png)
+
+##### Worklog Integration
+![images/Marketplace/20130110/920x450/screen-3.png](images/Marketplace/20130110/920x450/screen-3.png)
