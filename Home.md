@@ -16,7 +16,11 @@ Please make sure the bug has not been reported already. If it has, feel free to 
 
 ### Support
 
-We don't offer direct support for this add-on. But you'll find anything you need in the [Wiki](https://github.com/Strategery-Inc/jira-harvest-time-tracker/wiki).
+For support please create a ticket in the [Issues](https://github.com/Strategery-Inc/jira-harvest-time-tracker/issues) section. Make sure you search for your question/issue before submitting it: its very likely someone else already posted it.
+
+### Limitations
+* Our plugin is not good at handling time-entries that were NOT created through JIRA. This is due to a limitation on the architecture of the Harvest API and its lack of web-hooks. For a more in-depth discussion on this topic please refer to [this issue](https://github.com/Strategery-Inc/jira-harvest-time-tracker/issues/12).
+* Users will have to log into their Harvest accounts through our plugin even if they're already logged into the Harvest GUI (e.g. http://yourcompany.harvest.com/). That's because we don't have access to Harvest sessions that were created outside JIRA. This is more of a security feature than a limitation.
 
 # Screenshots
 
