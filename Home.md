@@ -25,10 +25,10 @@ For support please create a ticket in the [Issues](https://github.com/Strategery
 # Screenshots
 
 ##### Widget Location
-![https://raw2.github.com/Strategery-Inc/jira-harvest-time-tracker/master/images/Marketplace/20130110/920x450/screen-1-b.png](https://raw2.github.com/Strategery-Inc/jira-harvest-time-tracker/master/images/Marketplace/20130110/920x450/screen-1-b.png)
+![https://raw.githubusercontent.com/Strategery-Inc/jira-harvest-time-tracker/master/images/Marketplace/widget-location.png](https://raw.githubusercontent.com/Strategery-Inc/jira-harvest-time-tracker/master/images/Marketplace/widget-location.png)
 
 ##### Harvest Popup
-![https://raw2.github.com/Strategery-Inc/jira-harvest-time-tracker/master/images/Marketplace/20130110/920x450/screen-4-b.png](https://raw2.github.com/Strategery-Inc/jira-harvest-time-tracker/master/images/Marketplace/20130110/920x450/screen-4-b.png)
+![https://raw.githubusercontent.com/Strategery-Inc/jira-harvest-time-tracker/master/images/Marketplace/track-time-popup-small.png](https://raw.githubusercontent.com/Strategery-Inc/jira-harvest-time-tracker/master/images/Marketplace/track-time-popup-small.png)
 
 ##### Worklog Integration
-![https://raw2.github.com/Strategery-Inc/jira-harvest-time-tracker/master/images/Marketplace/20130110/920x450/screen-3.png](https://raw2.github.com/Strategery-Inc/jira-harvest-time-tracker/master/images/Marketplace/20130110/920x450/screen-3.png)
+![https://raw.githubusercontent.com/Strategery-Inc/jira-harvest-time-tracker/master/images/Marketplace/20130110/920x450/screen-3.png](https://raw.githubusercontent.com/Strategery-Inc/jira-harvest-time-tracker/master/images/Marketplace/20130110/920x450/screen-3.png)
