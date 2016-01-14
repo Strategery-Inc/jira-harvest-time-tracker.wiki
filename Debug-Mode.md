@@ -6,7 +6,7 @@
 
 Debug Mode should now be enabled. Debug output will be printed to the Console as you interact with our plugin.
 
-Once you were able to reproduce the error with Debug Mode enabled, copy the output from the console into a file and email it to us at: `jira (at) usestrategery (dot) com`. If you also reported an issue in this Github space, please include a reference to it.
+Once you were able to reproduce the error with Debug Mode enabled, copy the output from the console into a file and email it to us at: `contact (at) usestrategery (dot) com`. If you also reported an issue in this Github space, please include a reference to it.
 
 ## Debug Levels
 Debug output can be filtered into several levels:
