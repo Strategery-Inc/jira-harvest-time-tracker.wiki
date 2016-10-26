@@ -5,9 +5,6 @@ Track time in Harvest directly from your JIRA issues!
 
 Download this JIRA Plugin at: https://marketplace.atlassian.com/1211356
 
-### OnDemand Support
-As of April 29, 2014 our plugin is also available for OnDemand users! Check it out and give us your feedback!
-
 ### Found a Bug?
 
 If you find a bug with the add-on please report it in the [Issues](https://github.com/Strategery-Inc/jira-harvest-time-tracker/issues) section. If possible, include screenshots and debugging information. You can learn more about how to get debugging information in the [Debug Mode](https://github.com/Strategery-Inc/jira-harvest-time-tracker/wiki/Debug-Mode) page.
