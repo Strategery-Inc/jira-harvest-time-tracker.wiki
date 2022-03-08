@@ -1,13 +1,18 @@
+Early 2022 Harvest shut down their v1.0 API.
 
-# Jira Cloud Users
-If you're using Jira Cloud and are experiencing issues logging in, there's a possibility you're using a deprecated version of the App. The App that's being actively maintained is 
+If you're experiencing issues logging in, your situation may fall under one of the following scenarios.
+
+# For Jira Cloud Users
+If you're using Jira Cloud and are experiencing issues logging in, there's a possibility you're using a deprecated version of the App that uses the Harvest v1.0 API that was recently shut down. The App that's being actively maintained is called [Harvester Real-Time Tracking](https://marketplace.atlassian.com/apps/1219223/harvester-real-time-tracking?tab=reviews&hosting=cloud). We recommend that you switch to that App for a more seamless experience.
 
 
 # Jira Server Users
-    Create a new OAuth App in Harvest. You can view your existing apps and create a new one in https://developers.harvestapp.com/
-    On the settings page of our plugin in JIRA:
-        Re-configure the plugin in JIRA to use this new APP (copy the new Client ID of the app)
-        The domain / URL should be pointing to api.harvestapp.com
+**(1)** If you're using Jira Server then please still also make sure you're using the [Harvester Real-Time Tracking](https://marketplace.atlassian.com/apps/1219223/harvester-real-time-tracking?tab=reviews&hosting=cloud) app, and not the deprecated app.
 
+**(2)**  If you're already using [Harvester Real-Time Tracking](https://marketplace.atlassian.com/apps/1219223/harvester-real-time-tracking?tab=reviews&hosting=cloud), then there's a chance that your "OAuth application" was created for the Harvest v1.0 API. This means that a NEW "OAuth appplication" needs to be created for the Harvest v2.0 API. You can view your existing Harvest "Oauth applications" and create a new one in https://developers.harvestapp.com/
 
-See issues #108 #109 for context.
+If you're not sure whether you should create a new "Oauth application" or not: please go ahead and create a new one anyway – it will work anyway.
+
+**(3)**  After creating the "OAuth application" in Harvest, copy the "Client ID" that was generated for it and paste it in the configuration section of our Jira App.
+
+For more context you can refer to issues #108 and #109.
