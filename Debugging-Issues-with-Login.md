@@ -17,4 +17,4 @@ If you're not sure whether you should create a new "Oauth application" or not: p
 
 **(4)**  In the configuration section of our Jira App: if you see the "API Host" field, please make sure the value is `api.harvestapp.com`. This is important because it's another change Harvest introduced to their APIs. Future versions of our plugin will remove this field, but if you're running on an older version you may still see it.
 
-For more context you can refer to issues #108 and #109.
+For more context you can refer to issues [#108](https://github.com/Strategery-Inc/jira-harvest-time-tracker/issues/108) and [#109](https://github.com/Strategery-Inc/jira-harvest-time-tracker/issues/109).
