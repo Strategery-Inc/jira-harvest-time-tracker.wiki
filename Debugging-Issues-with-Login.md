@@ -13,6 +13,8 @@ If you're using Jira Cloud and are experiencing issues logging in, there's a pos
 
 If you're not sure whether you should create a new "Oauth application" or not: please go ahead and create a new one anyway – it will work anyway.
 
-**(3)**  After creating the "OAuth application" in Harvest, copy the "Client ID" that was generated for it and paste it in the configuration section of our Jira App.
+**(3)**  After creating the "OAuth application" in Harvest, copy the "Client ID" that was generated for it and paste it in the configuration section of our Jira App in the "OAuth Client ID" field.
+
+**(4)**  In the configuration section of our Jira App: if you see the "API Host" field, please make sure the value is `api.harvestapp.com`
 
 For more context you can refer to issues #108 and #109.
